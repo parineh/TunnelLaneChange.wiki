@@ -1,4 +1,4 @@
-# Emergency Lane Violation Detection
+# Emergency Lane Enforcement System
 
 System Specifications
 
@@ -76,6 +76,7 @@ The steps to prepare the software for emergency lane control are as follows:
     Define the necessary parameters for the cameras (such as fps).
     Define emergency lane areas graphically.
     Define additional settings such as image storage location, image dumping period, and more.
+
 
 
 Sample Images:
