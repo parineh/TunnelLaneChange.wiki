@@ -38,10 +38,16 @@ The system's hardware comprises the following components:
 
 Camera Specifications
 
-(Insert camera specifications image here)
-Projector
+![image](https://github.com/parineh/TunnelLaneChange/assets/88362316/70a551c7-76dc-4549-a79f-8f47061080a4)
+![image](https://github.com/parineh/TunnelLaneChange/assets/88362316/6d4ceaac-6e8c-4e92-a917-ab8fc11b84d1)
+
+
+
+
+## Projector
 
 The projector is used to improve the quality of license plates in the captured images.
+![image](https://github.com/parineh/TunnelLaneChange/assets/88362316/2e7d9761-ed08-4232-9711-e437f1101442)
 
 
 ## Software Features
@@ -64,8 +70,25 @@ The system boasts the following software features:
 
 ## Images
 
-The images below illustrate the system installed and operational in the tunnel.
+After configuration of the system, as shown below:
 
-(Insert images of the installed system here)
+![sodapdf-converted](https://github.com/parineh/TunnelLaneChange/assets/88362316/ae69fbd4-5617-47f2-b304-6cc968c6a4d6)
+
+
+The images below illustrate the system installed and operational in the tunnel.
+![chan01_20131109-120003-790_0_1_0171Y64655_60kph_CAR1](https://github.com/parineh/TunnelLaneChange/assets/88362316/60a598be-5cca-4ed1-a5dd-ee57f4c7e174)
+![chan01_20131109-120003-790_0_1_0171Y64655_60kph_PLATE](https://github.com/parineh/TunnelLaneChange/assets/88362316/b7e6cad2-c886-477c-9912-5f471c69b795)
+![Pic4](https://github.com/parineh/TunnelLaneChange/assets/88362316/cd50eda0-cbb5-47f8-b5d8-de14d608b988)
+----
+![chan01_20131109-120041-520_0_2_0076B28588_64kph_CAR1](https://github.com/parineh/TunnelLaneChange/assets/88362316/68a46c51-099a-4a5b-a859-c18177b530da)
+![chan01_20131109-120041-520_0_2_0076B28588_64kph_PLATE](https://github.com/parineh/TunnelLaneChange/assets/88362316/ae58589b-75ff-4c94-a1f7-b7d15fea96aa)
+---
+![chan01_20131109-120041-760_0_1_0058L64255_48kph_CAR1](https://github.com/parineh/TunnelLaneChange/assets/88362316/6da530be-8d13-405f-a892-62a532dec432)
+![chan01_20131109-120041-760_0_1_0058L64255_48kph_PLATE](https://github.com/parineh/TunnelLaneChange/assets/88362316/dc38f808-4853-42ef-b37f-28ba4a427834)
+
+
+
+
+
 
 This comprehensive solution ensures that traffic rules are strictly enforced, thus enhancing safety and reducing violations within tunnels.
