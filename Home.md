@@ -1,4 +1,6 @@
-# Importance of Traffic Safety in Tunnels
+# Lane Change Detection in Tunnels
+
+## Importance of Traffic Safety in Tunnels
 
 Ensuring traffic safety in tunnels is paramount due to the unique challenges and risks these environments pose. Tunnels require strict adherence to traffic regulations to prevent accidents, manage congestion, and ensure the safety of all drivers. Key safety measures include maintaining lane discipline, adhering to speed limits, and avoiding the use of emergency lanes. Continuous monitoring and enforcement of these regulations are essential to mitigate risks and enhance safety within tunnels.
 
