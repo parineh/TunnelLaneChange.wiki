@@ -21,20 +21,20 @@ To reduce violations and enhance safety in tunnels, continuous traffic monitorin
 
 Mahya Intelligent Transportation Systems (M-ITS) offers a state-of-the-art solution for tunnel safety, featuring the following capabilities:
 
-    Lane Change Control: Monitoring and controlling lane changes for passing vehicles.
-    Emergency Lane Control: Ensuring no vehicles drive in the emergency lane.
-    Speed Control: Monitoring and enforcing the average speed of passing vehicles.
-    Violation Image Capture: Capturing images of violating vehicles.
-    Violation Video Recording: Recording videos of violating vehicles.
-    Continuous Video Recording: Providing continuous video recording of the area.
-    High Precision: Offering highly accurate vehicle detection and license plate recognition.
+- Lane Change Control: Monitoring and controlling lane changes for passing vehicles.
+- Emergency Lane Control: Ensuring no vehicles drive in the emergency lane.
+- Speed Control: Monitoring and enforcing the average speed of passing vehicles.
+- Violation Image Capture: Capturing images of violating vehicles.
+- Violation Video Recording: Recording videos of violating vehicles.
+- Continuous Video Recording: Providing continuous video recording of the area.
+- High Precision: Offering highly accurate vehicle detection and license plate recognition.
 
 ## Hardware Components
 
 The system's hardware comprises the following components:
 
-    Camera: Details provided in the image below.
-    Projector: Used to enhance license plate clarity in images.
+- Camera: Details provided in the image below.
+- Projector: Used to enhance license plate clarity in images.
 
 Camera Specifications
 
@@ -54,17 +54,17 @@ The projector is used to improve the quality of license plates in the captured i
 
 The system boasts the following software features:
 
-    High Accuracy: Exceptional accuracy in vehicle detection and license plate recognition.
-    Real-Time Detection: Real-time detection of more than three violating vehicles simultaneously.
-    Violation Zone Definition: Ability to define violation zones within the software.
-    Detailed Violation Information: Capturing and displaying the following details on the output image:
-        Vehicle license plate number
-        Type of violation (lane change, reverse driving, emergency lane driving, excessive speed)
-        Vehicle image capture even in the absence of a license plate
-        Time
-        Date
-        Lane number
-        Speed
+- High Accuracy: Exceptional accuracy in vehicle detection and license plate recognition.
+- Real-Time Detection: Real-time detection of more than three violating vehicles simultaneously.
+- Violation Zone Definition: Ability to define violation zones within the software.
+- Detailed Violation Information: Capturing and displaying the following details on the output image:
+  - Vehicle license plate number
+  - Type of violation (lane change, reverse driving, emergency lane driving, excessive speed)
+  - Vehicle image capture even in the absence of a license plate
+  - Time
+  - Date
+  - Lane number
+  - Approximate Speed
     Violation Video Recording: Recording videos for each violating vehicle.
     Continuous Video Recording: Continuous recording and display of images.
 
