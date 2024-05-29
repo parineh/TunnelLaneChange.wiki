@@ -10,9 +10,9 @@ https://github.com/parineh/TunnelLaneChange/assets/88362316/32bb7776-3af7-45a0-a
 
 Depending on environmental conditions, certain common traffic rules are crucial for safety in tunnels. Adherence to these rules can significantly increase the security and well-being of drivers. Important rules include:
 
-    Maintaining Lane Discipline: Avoiding lane changes.
-    Adhering to Speed Limits: Maintaining the permissible average speed.
-    Avoiding the Emergency Lane: Not driving in the emergency lane.
+- Maintaining Lane Discipline: Avoiding lane changes.
+- Adhering to Speed Limits: Maintaining the permissible average speed.
+- Avoiding the Emergency Lane: Not driving in the emergency lane.
 
 To reduce violations and enhance safety in tunnels, continuous traffic monitoring and enforcement are essential.
 
